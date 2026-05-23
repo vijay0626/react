@@ -1,0 +1,55 @@
+
+/* Full page center */
+.container {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  transition: background-color 0.5s ease;
+}
+
+/* Background when bulb is ON */
+.light-on {
+  background-color: #fff4a3;
+}
+
+/* Background when bulb is OFF */
+.light-off {
+  background-color: #1e1e1e;
+}
+
+/* Bulb style */
+.bulb {
+  font-size: 150px;
+  margin-bottom: 20px;
+  transition: transform 0.3s ease;
+}
+
+.bulb:hover {
+  transform: scale(1.1);
+}
+
+/* Button style */
+button {
+  padding: 12px 25px;
+  font-size: 18px;
+  font-weight: bold;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  background-color: orange;
+  color: white;
+  transition: all 0.3s ease;
+}
+
+/* Hover effect */
+button:hover {
+  background-color: darkorange;
+  transform: scale(1.05);
+}
+
+/* Button click effect */
+button:active {
+  transform: scale(0.95);
+}
